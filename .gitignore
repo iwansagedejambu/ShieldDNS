@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+server/.env
+web/.env
+web/.env.local
+web/dist/
+server/data/*.sqlite
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
